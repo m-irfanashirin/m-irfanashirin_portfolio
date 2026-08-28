@@ -1,0 +1,1346 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <meta
+    name="description"
+    content="Irfanashirin M — Full Stack Developer and Cyber Security student building responsive, useful and modern digital experiences."
+  />
+
+  <meta
+    name="keywords"
+    content="Irfanashirin, Full Stack Developer, React Developer, JavaScript, Cyber Security, Portfolio"
+  />
+
+  <meta name="author" content="Irfanashirin M" />
+
+  <meta name="theme-color" content="#f7f8fc" />
+
+  <title>
+    Irfanashirin M — Full Stack Developer
+  </title>
+
+  <!-- Premium blue/violet favicon -->
+  <link
+    rel="icon"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop stop-color='%232563eb'/%3E%3Cstop offset='1' stop-color='%238b5cf6'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='32' height='32' rx='8' fill='url(%23g)'/%3E%3Ctext x='16' y='23' font-family='Arial' font-size='20' font-weight='700' fill='white' text-anchor='middle'%3EI%3C/text%3E%3C/svg%3E"
+  />
+
+  <!-- Google font -->
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Main stylesheet -->
+  <link
+    rel="stylesheet"
+    href="./styles.css"
+  />
+</head>
+
+<body>
+
+  <!-- =====================================================
+       PRELOADER
+  ====================================================== -->
+
+  <div
+    class="preloader"
+    id="preloader"
+    aria-hidden="true"
+  >
+
+    <div class="preloader-stack">
+
+      <span class="preloader-word preloader-word--ghost">
+        IRFANASHIRIN
+      </span>
+
+      <span
+        class="preloader-word preloader-word--fill"
+        id="preloader-fill"
+      >
+        IRFANASHIRIN
+      </span>
+
+    </div>
+
+    <div class="preloader-meta">
+
+      <span>
+        FULL STACK DEVELOPER
+      </span>
+
+      <span id="preloader-count">
+        0%
+      </span>
+
+    </div>
+
+  </div>
+
+
+  <!-- =====================================================
+       GLOBAL UI
+  ====================================================== -->
+
+  <div class="noise"></div>
+
+  <div
+    class="progress-bar"
+    id="progress-bar"
+  ></div>
+
+  <div
+    class="cursor-dot"
+    id="cursor-dot"
+  ></div>
+
+  <div
+    class="cursor-ring"
+    id="cursor-ring"
+  ></div>
+
+
+  <!-- =====================================================
+       HEADER
+  ====================================================== -->
+
+  <header class="site-header">
+
+    <!-- Logo -->
+
+    <a
+      class="brand"
+      href="#top"
+      aria-label="Irfanashirin home"
+    >
+
+      <span class="brand-mark">
+        I
+      </span>
+
+      <span>
+        IRFANASHIRIN
+        <b>.M</b>
+      </span>
+
+    </a>
+
+
+    <!-- Desktop Navigation -->
+
+    <nav
+      class="desktop-nav"
+      aria-label="Main navigation"
+    >
+
+      <a
+        href="#about"
+        class="active"
+      >
+        About
+      </a>
+
+      <a href="#skills">
+        Skills
+      </a>
+
+      <a href="#work">
+        Work
+      </a>
+
+      <a href="#journey">
+        Journey
+      </a>
+
+      <a href="#contact">
+        Contact
+      </a>
+
+    </nav>
+
+
+    <!-- Resume -->
+
+    <a
+      class="resume-button"
+      href="./assets/irfana-resume.pdf"
+      download
+    >
+      Resume
+      <span>↗</span>
+    </a>
+
+
+    <!-- Mobile Menu -->
+
+    <button
+      class="menu-button"
+      id="menu-button"
+      aria-label="Toggle navigation"
+      aria-expanded="false"
+      type="button"
+    >
+
+      <span></span>
+      <span></span>
+
+    </button>
+
+  </header>
+
+
+  <!-- =====================================================
+       MOBILE NAVIGATION
+  ====================================================== -->
+
+
+
+  <!-- =====================================================
+       MAIN
+  ====================================================== -->
+
+  <main id="main">
+
+
+    <!-- ===================================================
+         HERO
+    ==================================================== -->
+
+    <section
+      class="hero"
+      id="top"
+    >
+
+      <!-- Hero video -->
+
+      <video
+        id="hero-video"
+        class="hero-video"
+        src="./assets/hero-reel.mp4"
+        autoplay
+        playsinline
+        preload="metadata"
+      ></video>
+
+
+      <!-- Video overlay -->
+
+      <div class="hero-vignette"></div>
+
+
+      <!-- Location -->
+
+      <div class="location">
+
+        TAMIL NADU · INDIA
+
+        <i></i>
+
+      </div>
+
+
+      <!-- Hero content -->
+
+      <div class="hero-content">
+
+        <!-- Eyebrow -->
+
+        <div
+          class="eyebrow hero-in"
+          style="--d:0"
+        >
+
+          <span></span>
+
+          FULL STACK DEVELOPER
+          ·
+          CYBER SECURITY
+
+        </div>
+
+
+        <!-- Main heading -->
+
+        <h1
+          class="hero-in"
+          style="--d:1"
+        >
+
+          IRFANA<span>SHIRIN</span>
+
+          <small>
+
+            M
+            /
+            <em>
+              building digital experiences that matter.
+            </em>
+
+          </small>
+
+        </h1>
+
+
+        <!-- Hero bottom -->
+
+        <div
+          class="hero-bottom hero-in"
+          style="--d:2"
+        >
+
+          <p>
+            Final-year Cyber Security student and
+            Full Stack Developer creating responsive,
+            useful and user-focused digital experiences.
+          </p>
+
+
+          <a
+            class="line-link"
+            href="#work"
+          >
+
+            Explore my work
+
+            <span>
+              ↘
+            </span>
+
+          </a>
+
+        </div>
+
+      </div>
+
+
+      <!-- Reel control -->
+
+      <button
+        class="reel-button hero-in"
+        style="--d:3"
+        id="reel-button"
+        type="button"
+        aria-label="Pause background reel"
+      >
+
+        <b id="reel-icon">
+          Ⅱ
+        </b>
+
+        <span id="reel-label">
+          Pause reel
+        </span>
+
+      </button>
+
+
+      <!-- Scroll cue -->
+
+      <a
+        class="scroll-cue hero-in"
+        style="--d:3"
+        href="#about"
+        aria-label="Scroll to about section"
+      >
+
+        <span></span>
+
+        Scroll
+
+      </a>
+
+    </section>
+
+
+    <!-- ===================================================
+         ABOUT
+    ==================================================== -->
+
+    <section
+      class="about section-light"
+      id="about"
+    >
+
+      <div class="section-grid">
+
+
+        <!-- About heading -->
+
+        <div class="reveal">
+
+          <div class="section-label">
+            01 / THE PERSON
+          </div>
+
+          <h2>
+
+            Curious by default.
+
+            <br />
+
+            <strong>
+              Precise
+            </strong>
+
+            by choice.
+
+          </h2>
+
+        </div>
+
+
+        <!-- About content -->
+
+        <div class="about-copy reveal">
+
+          <p class="lead">
+
+            I like the space where systems and stories
+            meet — turning an idea into an interface
+            someone can use without a manual.
+
+          </p>
+
+
+          <p>
+
+            I'm
+            <b>IRFANASHIRIN M</b>,
+            a final-year B.E CSE
+            (Cyber Security) student at
+            K S R Institute for Engineering and Technology.
+
+            With a CGPA of
+            <b>9.17</b>,
+            I build responsive web applications
+            using ReactJS, JavaScript, MongoDB,
+            MySQL and modern web technologies.
+
+          </p>
+
+
+          <!-- Stats -->
+
+          <div class="stats">
+
+            <div>
+
+              <b>
+                9.17
+              </b>
+
+              <span>
+                CGPA
+              </span>
+
+            </div>
+
+
+            <div>
+
+              <b>
+                10+
+              </b>
+
+              <span>
+                Projects &amp; experiences
+              </span>
+
+            </div>
+
+
+            <div>
+
+              <b>
+                2026
+              </b>
+
+              <span>
+                Graduating
+              </span>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+      <!-- =================================================
+           SKILLS / TOOLBOX
+      ================================================== -->
+
+      <div
+        class="toolbox"
+        id="skills"
+      >
+
+        <div class="toolbox-head reveal">
+
+          <div class="section-label">
+            02 / THE TOOLBOX
+          </div>
+
+          <h3>
+            What I reach for, most days.
+          </h3>
+
+        </div>
+
+
+        <div class="toolbox-grid">
+
+
+          <!-- Languages -->
+
+          <div class="tool-card reveal">
+
+            <span class="tool-card-label">
+              Languages
+            </span>
+
+            <ul>
+
+              <li>
+                Java
+              </li>
+
+              <li>
+                Python
+              </li>
+
+            </ul>
+
+          </div>
+
+
+          <!-- Frontend -->
+
+          <div class="tool-card reveal">
+
+            <span class="tool-card-label">
+              Frontend
+            </span>
+
+            <ul>
+
+              <li>
+                HTML5
+              </li>
+
+              <li>
+                CSS3
+              </li>
+
+              <li>
+                JavaScript
+              </li>
+
+              <li>
+                React JS
+              </li>
+
+            </ul>
+
+          </div>
+
+
+          <!-- Database -->
+
+          <div class="tool-card reveal">
+
+            <span class="tool-card-label">
+              Database
+            </span>
+
+            <ul>
+
+              <li>
+                MongoDB
+              </li>
+
+              <li>
+                MySQL
+              </li>
+
+            </ul>
+
+          </div>
+
+
+          <!-- Workflow -->
+
+          <div class="tool-card reveal">
+
+            <span class="tool-card-label">
+              Workflow
+            </span>
+
+            <ul>
+
+              <li>
+                Git
+              </li>
+
+              <li>
+                VS Code
+              </li>
+
+              <li>
+                REST APIs
+              </li>
+
+              <li>
+                Responsive UI
+              </li>
+
+            </ul>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         SKILLS MARQUEE
+    ==================================================== -->
+
+    <section
+      class="skills-band"
+      aria-label="Technologies"
+    >
+
+      <div class="marquee">
+
+        <span>JAVA</span>
+        <i>✦</i>
+
+        <span>PYTHON</span>
+        <i>✦</i>
+
+        <span>REACT JS</span>
+        <i>✦</i>
+
+        <span>JAVASCRIPT</span>
+        <i>✦</i>
+
+        <span>HTML5</span>
+        <i>✦</i>
+
+        <span>CSS3</span>
+        <i>✦</i>
+
+
+        <!-- Duplicate for smooth marquee -->
+
+        <span>JAVA</span>
+        <i>✦</i>
+
+        <span>PYTHON</span>
+        <i>✦</i>
+
+        <span>REACT JS</span>
+        <i>✦</i>
+
+        <span>JAVASCRIPT</span>
+        <i>✦</i>
+
+        <span>HTML5</span>
+        <i>✦</i>
+
+        <span>CSS3</span>
+        <i>✦</i>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         WORK / PROJECTS
+    ==================================================== -->
+
+    <section
+      class="work"
+      id="work"
+    >
+
+      <div class="work-head reveal">
+
+        <div>
+
+          <div class="section-label">
+            03 / SELECTED WORK
+          </div>
+
+          <h2>
+
+            Built to be
+
+            <br />
+
+            <strong>
+              useful.
+            </strong>
+
+          </h2>
+
+        </div>
+
+
+        <p>
+
+          Projects that turn real problems —
+          commutes, food, productivity and discovery —
+          into clear digital experiences.
+
+        </p>
+
+      </div>
+
+
+      <!-- Project grid -->
+
+      <div class="project-grid">
+
+        <!-- Project 02 -->
+
+        <button
+          class="project-card offset reveal"
+          data-project="anime"
+          type="button"
+        >
+
+          <span class="project-no">
+            01
+          </span>
+
+          <h3>
+
+            Anime
+            <br />
+            Streaming Website
+
+          </h3>
+
+          <p>
+            Search, filter and discover anime
+            through a responsive React interface.
+          </p>
+
+          <span class="project-tech">
+            REACT · ROUTER · CSS
+          </span>
+
+          <span class="arrow">
+            ↗
+          </span>
+
+        </button>
+
+
+        <!-- Project 03 -->
+
+        <button
+          class="project-card reveal"
+          data-project="restaurant-react"
+          type="button"
+        >
+
+          <span class="project-no">
+            02
+          </span>
+
+          <h3>
+
+            Restaurant Site
+            <br />
+            — React Rebuild
+
+          </h3>
+
+          <p>
+            A restaurant experience rebuilt
+            with reusable React components.
+          </p>
+
+          <span class="project-tech">
+            REACT · ROUTER · CSS
+          </span>
+
+          <span class="arrow">
+            ↗
+          </span>
+
+        </button>
+
+
+        <!-- Project 04 -->
+
+        <button
+          class="project-card offset reveal"
+          data-project="food"
+          type="button"
+        >
+
+          <span class="project-no">
+            03
+          </span>
+
+          <h3>
+
+            Online Food
+            <br />
+            Ordering App
+
+          </h3>
+
+          <p>
+            Menu browsing and order management
+            backed by MongoDB.
+          </p>
+
+          <span class="project-tech">
+            HTML · JS · MONGODB
+          </span>
+
+          <span class="arrow">
+            ↗
+          </span>
+
+        </button>
+
+
+        <!-- Project 05 -->
+
+        <button
+          class="project-card reveal"
+          data-project="restaurant-html"
+          type="button"
+        >
+
+          <span class="project-no">
+            04
+          </span>
+
+          <h3>
+
+            Restaurant
+            <br />
+            Website
+
+          </h3>
+
+          <p>
+            Multi-page restaurant website with
+            menu, gallery, offers and motion.
+          </p>
+
+          <span class="project-tech">
+            HTML · CSS · JS
+          </span>
+
+          <span class="arrow">
+            ↗
+          </span>
+
+        </button>
+
+
+        <!-- Project 06 -->
+
+        <button
+          class="project-card offset reveal"
+          data-project="todo"
+          type="button"
+        >
+
+          <span class="project-no">
+            05
+          </span>
+
+          <h3>
+
+            To-Do List
+            <br />
+            Web App
+
+          </h3>
+
+          <p>
+            A task manager using local storage,
+            so nothing is lost after refresh.
+          </p>
+
+          <span class="project-tech">
+            HTML · CSS · JS
+          </span>
+
+          <span class="arrow">
+            ↗
+          </span>
+
+        </button>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         JOURNEY
+    ==================================================== -->
+
+    <section
+      class="journey section-light"
+      id="journey"
+    >
+
+      <div class="section-label reveal">
+        04 / THE JOURNEY
+      </div>
+
+
+      <div class="journey-head reveal">
+
+        <h2>
+
+          Learning in public.
+
+          <br />
+
+          <strong>
+            Building for real.
+          </strong>
+
+        </h2>
+
+
+        <p>
+
+          Every role has added another layer
+          to the way I think about products —
+          from interfaces and APIs to databases
+          and the details between them.
+
+        </p>
+
+      </div>
+
+
+      <!-- Timeline -->
+
+      <div class="timeline">
+
+
+        <!-- 2026 -->
+
+        <article class="timeline-item reveal">
+
+          <span>
+            2026
+          </span>
+
+          <div>
+
+            <h3>
+              Full Stack Development Intern
+            </h3>
+
+            <p>
+              Neophron Technologies, Erode
+            </p>
+
+            <small>
+              Responsive applications, RESTful APIs,
+              databases, debugging and performance.
+            </small>
+
+          </div>
+
+        </article>
+
+
+        <!-- 2025 -->
+
+        <article class="timeline-item reveal">
+
+          <span>
+            2025
+          </span>
+
+          <div>
+
+            <h3>
+              Full Stack Development Intern
+            </h3>
+
+            <p>
+              NoviTech R&amp;D Pvt Ltd
+            </p>
+
+            <small>
+              Developed responsive web applications
+              and optimized backend performance.
+            </small>
+
+          </div>
+
+        </article>
+
+
+        <!-- 2025 -->
+
+        <article class="timeline-item reveal">
+
+          <span>
+            2025
+          </span>
+
+          <div>
+
+            <h3>
+              Full Stack Development Intern
+            </h3>
+
+            <p>
+              Twincord Technology
+            </p>
+
+            <small>
+              API integration and dynamic
+              module development.
+            </small>
+
+          </div>
+
+        </article>
+
+
+        <!-- 2024 -->
+
+        <article class="timeline-item reveal">
+
+          <span>
+            2024
+          </span>
+
+          <div>
+
+            <h3>
+              UI/UX Design Intern
+            </h3>
+
+            <p>
+              StackQueue
+            </p>
+
+            <small>
+              Wireframes and interactive prototypes
+              that made ideas easier to use.
+            </small>
+
+          </div>
+
+        </article>
+
+      </div>
+
+
+      <!-- =================================================
+           CERTIFICATIONS / ACHIEVEMENTS
+      ================================================== -->
+
+      <div class="recognition">
+
+
+        <!-- Certifications -->
+
+        <div class="recognition-col reveal">
+
+          <span class="recognition-label">
+            Certifications
+          </span>
+
+          <ul>
+
+            <li>
+              <i></i>
+              HackerRank Certified — Java (Basic)
+            </li>
+
+            <li>
+              <i></i>
+              HackerRank Certified — Python (Basic)
+            </li>
+
+            <li>
+              <i></i>
+              NPTEL — Industry 4.0 &amp; IIoT
+              (Elite + Silver)
+            </li>
+
+          </ul>
+
+        </div>
+
+
+        <!-- Achievements -->
+
+        <div class="recognition-col reveal">
+
+          <span class="recognition-label">
+            Achievements
+          </span>
+
+          <ul>
+
+            <li>
+              <i></i>
+              Academic Topper Award
+            </li>
+
+            <li>
+              <i></i>
+              2nd Place, Paper Presentation —
+              Muthayammal Engineering College
+            </li>
+
+            <li>
+              <i></i>
+              National-Level Hackathon Participant —
+              Bharathiar University
+            </li>
+
+            <li>
+              <i></i>
+              NPTEL Elite + Silver — 77%
+            </li>
+
+          </ul>
+
+        </div>
+
+      </div>
+
+    </section>
+
+
+    <!-- ===================================================
+         CONTACT
+    ==================================================== -->
+
+    <section
+      class="contact"
+      id="contact"
+    >
+
+      <div class="contact-inner reveal">
+
+        <div class="section-label dark-label">
+          05 / LET'S TALK
+        </div>
+
+
+        <h2>
+
+          Have a good
+
+          <br />
+
+          <em>
+            problem?
+          </em>
+
+        </h2>
+
+
+        <!-- Email -->
+
+        <a
+          class="contact-email"
+          href="mailto:irfanashirin.m@gmail.com"
+        >
+
+          irfanashirin.m@gmail.com
+
+          <span>
+            ↗
+          </span>
+
+        </a>
+
+
+        <!-- Contact links -->
+
+        <div class="contact-links">
+
+          <a
+            href="https://github.com/m-irfanashirin"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
+
+          <a
+            href="https://www.linkedin.com/in/irfanashirin-m/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+
+          <a
+            href="https://www.hackerrank.com/profile/irfanashirin_m"
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            HackerRank
+          </a>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+
+  <!-- =====================================================
+       FOOTER
+  ====================================================== -->
+
+  <footer class="footer">
+
+  <div class="footer-top">
+
+    <span>
+      IRFANASHIRIN M
+    </span>
+
+    <span>
+      AVAILABLE WORLDWIDE · 2026
+    </span>
+
+  </div>
+
+
+  <div class="footer-name">
+    <span>LET'S BUILD</span>
+    <strong>SOMETHING GREAT.</strong>
+  </div>
+
+
+  <div class="footer-message">
+
+    <p>
+      Thanks for stopping by. I'm always open to new ideas,
+      collaborations, and meaningful opportunities.
+    </p>
+
+    <a href="#contact">
+      Start a conversation <span>↗</span>
+    </a>
+
+  </div>
+
+
+  <div class="footer-bottom">
+
+    <span>
+      © 2026 Irfanashirin M
+    </span>
+
+    <a href="#top">
+      Back to top ↑
+    </a>
+
+  </div>
+
+</footer>
+
+
+  <!-- =====================================================
+       PROJECT DIALOG
+  ====================================================== -->
+
+  <dialog
+    class="project-dialog"
+    id="project-dialog"
+  >
+
+    <button
+      class="close-dialog"
+      aria-label="Close project details"
+      type="button"
+    >
+      ×
+    </button>
+
+
+    <div
+      class="dialog-number"
+      id="dialog-number"
+    ></div>
+
+
+    <h2
+      id="dialog-title"
+    ></h2>
+
+
+    <p
+      id="dialog-copy"
+    ></p>
+
+
+    <ul
+      class="dialog-highlights"
+      id="dialog-highlights"
+    ></ul>
+
+
+    <div
+      class="dialog-tech"
+      id="dialog-tech"
+    ></div>
+
+  </dialog>
+
+
+  <!-- =====================================================
+       JAVASCRIPT
+  ====================================================== -->
+
+  <script src="./script.js"></script>
+  
+</body>
+</html>
